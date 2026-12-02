@@ -8,7 +8,7 @@ Bootstrap 5 + vanilla JavaScript (`fetch()`) frontend served from `src/main/reso
 2. Edit `src/main/resources/application.properties` (or set `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`).
    The database `theatre_db` is created automatically and the `TheatreBookings` table is created by JPA.
 3. `mvn spring-boot:run`
-4. Open http://localhost:8080/
+4. Open http://localhost:8086/
 
 ## Frontend pages
 | Page | File | Purpose |
@@ -39,3 +39,21 @@ Sample POST body:
  "showTime":"18:30","seatsBooked":3,"unitPrice":250.00}
 ```
 `TotalAmount = SeatsBooked x UnitPrice` is calculated in `TheatreServiceImpl`.
+# Curtain Call – Theatre Ticket Booking System
+
+## Project Screenshots
+
+### 1. Home Page
+![Home Page](images/home%20page.png)
+
+### 2. Add Booking
+![Add Booking](images/add.png)
+
+### 3. Update Booking
+![Update Booking](images/update.png)
+
+### 4. Cancel Booking
+![Cancel Booking](images/delete.png)
+
+### 5. Booking Reports
+![Booking Reports](images/report.png)
