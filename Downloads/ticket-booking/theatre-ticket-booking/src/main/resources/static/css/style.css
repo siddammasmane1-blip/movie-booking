@@ -1,0 +1,340 @@
+/* ==========================================================
+   Box Office - Theatre Ticket Booking
+   Palette: ink, curtain crimson, brass, cool paper
+   Type:    Fraunces (headings) + Figtree (body)
+   ========================================================== */
+
+:root {
+  --ink: #151a2e;
+  --ink-soft: #232943;
+  --curtain: #9c1b3f;
+  --curtain-dark: #7f1433;
+  --brass: #c79a2b;
+  --brass-dark: #a98020;
+  --paper: #f5f6fb;
+  --card: #ffffff;
+  --line: #dde1ec;
+  --text: #1b2033;
+  --muted: #5d647c;
+
+  --bs-body-font-family: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bs-body-color: var(--text);
+  --bs-body-bg: var(--paper);
+  --bs-link-color: var(--curtain);
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  background: var(--paper);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+h1, h2, h3, .ticket-heading, .stat-value, .stub-movie {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--brass);
+  outline-offset: 2px;
+}
+
+/* ---------- Masthead ---------- */
+.masthead {
+  background: var(--ink);
+  color: #fff;
+  padding: 2.25rem 0 2rem;
+  border-bottom: 4px solid var(--curtain);
+}
+
+.masthead-kicker {
+  color: var(--brass);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.masthead-title {
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.4rem;
+}
+
+.masthead-sub {
+  color: #b9bfd6;
+  max-width: 56ch;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0.9rem 1.1rem;
+  border-left: 3px solid var(--brass);
+  background: var(--ink-soft);
+}
+
+.stat-label {
+  color: #aab1cc;
+  font-size: 0.9rem;
+}
+
+.stat-value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  font-weight: 600;
+  border-radius: 0.5rem;
+}
+
+.btn-brass {
+  background: var(--brass);
+  border-color: var(--brass);
+  color: var(--ink);
+}
+.btn-brass:hover, .btn-brass:focus-visible {
+  background: var(--brass-dark);
+  border-color: var(--brass-dark);
+  color: #fff;
+}
+
+.btn-curtain {
+  background: var(--curtain);
+  border-color: var(--curtain);
+  color: #fff;
+}
+.btn-curtain:hover, .btn-curtain:focus-visible {
+  background: var(--curtain-dark);
+  border-color: var(--curtain-dark);
+  color: #fff;
+}
+
+.btn-ink {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.btn-ink:hover, .btn-ink:focus-visible {
+  background: var(--ink-soft);
+  border-color: var(--ink-soft);
+  color: #fff;
+}
+.btn-ink:disabled {
+  background: var(--ink);
+  border-color: var(--ink);
+  opacity: 0.45;
+}
+
+.btn-outline-ink {
+  background: transparent;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+}
+.btn-outline-ink:hover, .btn-outline-ink:focus-visible {
+  background: var(--ink);
+  color: #fff;
+}
+
+.btn-seg {
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+.btn-check:checked + .btn-seg {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.btn-check:focus-visible + .btn-seg {
+  outline: 3px solid var(--brass);
+  outline-offset: 2px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------- Panels ---------- */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1.1rem 1.25rem;
+}
+
+.panel-title {
+  font-family: "Figtree", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.form-control, .form-select {
+  border-color: var(--line);
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.8rem;
+}
+.form-control:focus {
+  border-color: var(--curtain);
+  box-shadow: 0 0 0 0.2rem rgba(156, 27, 63, 0.18);
+}
+.form-label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  margin-bottom: 0.3rem;
+}
+
+/* ---------- Results ---------- */
+.result-text { font-weight: 600; }
+.result-totals { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.table-bookings {
+  --bs-table-bg: transparent;
+  font-variant-numeric: tabular-nums;
+}
+.table-bookings thead th {
+  background: #eef0f7;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+  padding: 0.85rem 1rem;
+  white-space: nowrap;
+}
+.table-bookings tbody td {
+  padding: 0.85rem 1rem;
+  border-color: var(--line);
+}
+.table-bookings tbody tr:hover td { background: #fafbfe; }
+
+.cell-id { color: var(--muted); font-weight: 600; }
+.cell-movie { font-weight: 700; }
+.cell-time { color: var(--muted); font-size: 0.9rem; }
+
+.seat-pill {
+  display: inline-block;
+  min-width: 2.4rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: #f6ecd2;
+  color: #6f5210;
+  font-weight: 700;
+  text-align: center;
+}
+
+.cell-total { font-weight: 700; }
+
+.btn-icon {
+  --size: 2.2rem;
+  width: var(--size);
+  height: var(--size);
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+}
+.btn-icon:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+.btn-icon.danger { color: var(--curtain); }
+.btn-icon.danger:hover { background: var(--curtain); border-color: var(--curtain); color: #fff; }
+
+.empty-state {
+  text-align: center;
+  padding: 3.5rem 1rem;
+  color: var(--muted);
+}
+.empty-state i { font-size: 2.6rem; color: var(--brass); }
+.empty-state h3 { font-size: 1.4rem; color: var(--text); margin: 0.5rem 0 0.25rem; }
+
+/* ---------- Ticket modal ---------- */
+.ticket.modal-content {
+  flex-direction: row;
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.ticket-main {
+  flex: 1 1 auto;
+  padding: 1.75rem 1.75rem 1.5rem;
+  min-width: 0;
+}
+
+.ticket-heading {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.ticket-stub {
+  flex: 0 0 300px;
+  background: var(--ink);
+  color: #fff;
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  border-left: 3px dashed var(--brass);
+}
+
+.stub-admit {
+  color: var(--brass);
+  font-weight: 700;
+}
+
+.stub-movie {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.stub-line {
+  color: #cfd4e6;
+  overflow-wrap: anywhere;
+}
+
+.stub-total {
+  margin-top: auto;
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+.stub-total-label { color: #aab1cc; font-size: 0.9rem; }
+.stub-total-value {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.stub-total-calc { color: #aab1cc; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+
+.confirm.modal-content { border: 0; border-radius: 1rem; }
+
+/* Toasts */
+.toast { border: 0; border-radius: 0.6rem; }
+.toast.toast-success { background: var(--ink); color: #fff; }
+.toast.toast-error { background: var(--curtain); color: #fff; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767.98px) {
+  .ticket.modal-content { flex-direction: column; }
+  .ticket-stub {
+    flex-basis: auto;
+    border-left: 0;
+    border-top: 3px dashed var(--brass);
+  }
+  .stub-total { margin-top: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
