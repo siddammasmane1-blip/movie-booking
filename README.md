@@ -41,10 +41,11 @@ Sample POST body:
 `TotalAmount = SeatsBooked x UnitPrice` is calculated in `TheatreServiceImpl`.
 # Curtain Call – Theatre Ticket Booking System
 
+
 ## Project Screenshots
 
 ### 1. Home Page
-![Home Page](images/home.png)
+![Home Page](images/home%20page.png)
 
 ### 2. Add Booking
 ![Add Booking](images/add.png)
@@ -53,10 +54,7 @@ Sample POST body:
 ![Update Booking](images/update.png)
 
 ### 4. Cancel Booking
-![Cancel Booking](images/delet.png)
+![Cancel Booking](images/delete.png)
 
-### 5.Report Booking
-
+### 5. Report Booking
 ![Report Booking](images/report.png)
-
-
