@@ -5,8 +5,6 @@
 <img width="1358" height="585" alt="add" src="https://github.com/user-attachments/assets/a54a869e-867a-4241-9cef-7a8710170306" />
 
 
-
-
 # Theatre Ticket Booking Management System
 
 Spring Boot 3 REST API (Controller -> Service -> Spring Data JPA -> MySQL) with a
