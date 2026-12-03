@@ -1,3 +1,14 @@
+<img width="1336" height="636" alt="home page" src="https://github.com/user-attachments/assets/deb3294c-3f14-40dd-99ca-02971127ec55" />
+
+<img width="1358" height="585" alt="add" src="https://github.com/user-attachments/assets/417c811a-bec7-4c85-aa20-a8a9630c624d" />
+
+<img width="1350" height="578" alt="update" src="https://github.com/user-attachments/assets/f0cae089-5c57-4a05-9f68-e17bbb9a138d" />
+
+<img width="1348" height="590" alt="delete" src="https://github.com/user-attachments/assets/d6bcb348-f539-4fab-82ff-8a552381d9b9" />
+
+<img width="1354" height="629" alt="report" src="https://github.com/user-attachments/assets/f0663b93-74f3-408b-a31c-f71061733a30" />
+
+
 # Theatre Ticket Booking Management System
 
 Spring Boot 3 REST API (Controller -> Service -> Spring Data JPA -> MySQL) with a
@@ -40,21 +51,3 @@ Sample POST body:
 ```
 `TotalAmount = SeatsBooked x UnitPrice` is calculated in `TheatreServiceImpl`.
 # Curtain Call – Theatre Ticket Booking System
-
-
-## Project Screenshots
-
-### 1. Home Page
-![Home Page](images/home%20page.png)
-
-### 2. Add Booking
-![Add Booking](images/add.png)
-
-### 3. Update Booking
-![Update Booking](images/update.png)
-
-### 4. Cancel Booking
-![Cancel Booking](images/delete.png)
-
-### 5. Report Booking
-![Report Booking](images/report.png)
