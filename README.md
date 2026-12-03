@@ -44,7 +44,7 @@ Sample POST body:
 ## Project Screenshots
 
 ### 1. Home Page
-![Home Page](images/home%20page.png)
+![Home Page](images/home.png)
 
 ### 2. Add Booking
 ![Add Booking](images/add.png)
@@ -53,7 +53,10 @@ Sample POST body:
 ![Update Booking](images/update.png)
 
 ### 4. Cancel Booking
-![Cancel Booking](images/delete.png)
+![Cancel Booking](images/delet.png)
 
-### 5. Booking Reports
-![Booking Reports](images/report.png)
+### 5.Report Booking
+
+![Report Booking](images/report.png)
+
+
