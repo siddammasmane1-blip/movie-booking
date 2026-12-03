@@ -51,3 +51,9 @@ Sample POST body:
 ```
 `TotalAmount = SeatsBooked x UnitPrice` is calculated in `TheatreServiceImpl`.
 # Curtain Call – Theatre Ticket Booking System
+
+
+## Live Demo
+
+**Live Website:** [ Theater-Booking-Mangment-System]
+(https://preview-app-859--5mrd5hq9.preview.emergentagent.com)
