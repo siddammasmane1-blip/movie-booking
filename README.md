@@ -1,13 +1,10 @@
-<img width="1336" height="636" alt="home page" src="https://github.com/user-attachments/assets/17397f45-b406-4baa-a698-910c6b28d4ef" />
-<img width="1336" height="636" alt="home page" src="https://github.com/user-attachments/assets/deb3294c-3f14-40dd-99ca-02971127ec55" />
 
-<img width="1358" height="585" alt="add" src="https://github.com/user-attachments/assets/417c811a-bec7-4c85-aa20-a8a9630c624d" />
+<img width="1350" height="578" alt="update" src="https://github.com/user-attachments/assets/d595c7f4-5171-4f28-ad3a-f78ee6af6e87" />
+<img width="1354" height="629" alt="report" src="https://github.com/user-attachments/assets/39d73db4-1dec-4f36-a52d-e648f8585a08" />
+<img width="1348" height="590" alt="delete" src="https://github.com/user-attachments/assets/1c2b417f-8ef6-435f-86c7-1a438ad487b8" />
+<img width="1358" height="585" alt="add" src="https://github.com/user-attachments/assets/d523ea48-c4fa-468f-82af-b55eba91fa4f" />
+<img width="1336" height="636" alt="home page" src="https://github.com/user-attachments/assets/aa20b5b2-1562-44de-a076-1b742829ae51" />
 
-<img width="1350" height="578" alt="update" src="https://github.com/user-attachments/assets/f0cae089-5c57-4a05-9f68-e17bbb9a138d" />
-
-<img width="1348" height="590" alt="delete" src="https://github.com/user-attachments/assets/d6bcb348-f539-4fab-82ff-8a552381d9b9" />
-
-<img width="1354" height="629" alt="report" src="https://github.com/user-attachments/assets/f0663b93-74f3-408b-a31c-f71061733a30" />
 
 
 # Theatre Ticket Booking Management System
