@@ -29,10 +29,24 @@
           <div class="invalid-feedback">Enter the customer's name.</div>
         </div>
         <div class="col-md-6">
-          <label class="form-label" for="movieName">Movie name</label>
-          <input class="form-control" id="movieName" maxlength="100" required placeholder="e.g. Kantara">
-          <div class="invalid-feedback">Enter the movie name.</div>
-        </div>
+    <label class="form-label" for="movieName">Movie name</label>
+
+    <select class="form-select" id="movieName" required>
+        <option value="">Select movie</option>
+        <option value="Kantara">Kantara</option>
+        <option value="KGF Chapter 2">KGF Chapter 2</option>
+        <option value="Salaar">Salaar</option>
+        <option value="Pushpa 2">Pushpa 2</option>
+        <option value="Devara">Devara</option>
+        <option value="Leo">Leo</option>
+        <option value="Jailer">Jailer</option>
+        <option value="Interstellar">Interstellar</option>
+        <option value="Inception">Inception</option>
+        <option value="Avengers Endgame">Avengers Endgame</option>
+    </select>
+
+    <div class="invalid-feedback">Select a movie name.</div>
+</div>
         <div class="col-md-4">
           <label class="form-label" for="showDate">Show date</label>
           <input type="date" class="form-control" id="showDate" required>
@@ -43,16 +57,38 @@
           <input type="time" class="form-control" id="showTime" required>
           <div class="invalid-feedback">Pick a show time.</div>
         </div>
+       <div class="col-md-2">
+    <label class="form-label" for="unitPrice">Price per seat (&#8377;)</label>
+
+    <select class="form-select" id="unitPrice" required>
+        <option value="">Select price</option>
+        <option value="100">₹100</option>
+        <option value="150">₹150</option>
+        <option value="200">₹200</option>
+        <option value="250">₹250</option>
+        <option value="300">₹300</option>
+        <option value="350">₹350</option>
+        <option value="400">₹400</option>
+    </select>
+
+    <div class="invalid-feedback">Select a ticket price.</div>
+</div>
         <div class="col-md-2">
-          <label class="form-label" for="seatsBooked">Seats</label>
-          <input type="number" class="form-control" id="seatsBooked" min="1" max="500" step="1" required>
-          <div class="invalid-feedback">At least 1 seat.</div>
-        </div>
-        <div class="col-md-2">
-          <label class="form-label" for="unitPrice">Price per seat (&#8377;)</label>
-          <input type="number" class="form-control" id="unitPrice" min="0.01" step="0.01" required>
-          <div class="invalid-feedback">Enter a price above 0.</div>
-        </div>
+    <label class="form-label" for="unitPrice">Price per seat (&#8377;)</label>
+
+    <select class="form-select" id="unitPrice" required>
+        <option value="">Select price</option>
+        <option value="100">₹100</option>
+        <option value="150">₹150</option>
+        <option value="200">₹200</option>
+        <option value="250">₹250</option>
+        <option value="300">₹300</option>
+        <option value="350">₹350</option>
+        <option value="400">₹400</option>
+    </select>
+
+    <div class="invalid-feedback">Select a ticket price.</div>
+</div>
         <div class="col-12">
           <div class="total-preview"><span>Total amount (seats &times; price)</span><strong id="totalPreview">&#8377;0.00</strong></div>
         </div>
