@@ -1,3 +1,9 @@
+<img width="1354" height="629" alt="report" src="https://github.com/user-attachments/assets/14863150-a2c8-4e2b-9b99-09aa80b6f6c1" />
+<img width="1348" height="590" alt="delete" src="https://github.com/user-attachments/assets/e1a6c479-4502-490d-bf14-42617e6e0d31" />
+<img width="1350" height="578" alt="update" src="https://github.com/user-attachments/assets/2ce307c8-44c7-426f-89b6-fa0262d304f0" />
+<img width="1358" height="585" alt="add" src="https://github.com/user-attachments/assets/a5cf5065-3881-4749-b01a-3a5e27518d06" />
+<img width="1336" height="636" alt="home page" src="https://github.com/user-attachments/assets/c70ef0e2-4529-46f7-b621-77057da6939f" />
+
 # Theatre Ticket Booking Management System
 
 Spring Boot 3 REST API (Controller -> Service -> Spring Data JPA -> MySQL) with a
@@ -42,19 +48,7 @@ Sample POST body:
 # Curtain Call – Theatre Ticket Booking System
 
 
-## Project Screenshots
+## Live Demo
 
-### 1. Home Page
-![Home Page](images/home%20page.png)
-
-### 2. Add Booking
-![Add Booking](images/add.png)
-
-### 3. Update Booking
-![Update Booking](images/update.png)
-
-### 4. Cancel Booking
-![Cancel Booking](images/delete.png)
-
-### 5. Report Booking
-![Report Booking](images/report.png)
+**Live Website:** [ Theater-Booking-Mangment-System]
+(https://preview-app-859--5mrd5hq9.preview.emergentagent.com)
